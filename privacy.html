@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AcornNote — Privacy Policy / 隐私政策</title>
+  <style>
+    :root { color-scheme: light dark; font: 1rem/1.65 system-ui,sans-serif; }
+    body { margin: 0; background: #f5f5f5; color: #121212; }
+    main { max-width: 42rem; margin: auto; padding: 3rem 1.25rem 4rem; }
+    h1,h2,h3 { line-height: 1.2; }
+    h1 { font-size: clamp(2.25rem,8vw,3.5rem); margin: 0; letter-spacing: -.04em; }
+    h2 { font-size: 1.65rem; margin: 0 0 1rem; }
+    h3 { font-size: 1.1rem; margin: 1.4rem 0 .3rem; }
+    p { margin: 0 0 .9rem; }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1rem 0 2rem; }
+    a { color: inherit; text-underline-offset: .2em; }
+    section { scroll-margin-top: 1rem; background: white; padding: clamp(1.2rem,4vw,2rem); border-radius: 1.25rem; margin: 1rem 0; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111; color: #f5f5f5; }
+      section { background: #1d1d1d; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AcornNote</h1>
+    <nav aria-label="Language and links">
+      <a href="#privacy">English</a>
+      <a href="#privacy-zh" lang="zh-Hans">简体中文</a>
+      <a href="support.html">Support / 技术支持</a>
+    </nav>
+  </header>
+  <section id="privacy" lang="en">
+    <h2>Privacy policy</h2>
+    <h3>Receipts and voice entry</h3>
+    <p>Receipts, photos, and expense records are stored on your device by default. Receipt text recognition and speech transcription run on device. Camera, photo, and microphone access are used for the features you choose to use.</p>
+    <h3>Optional online features</h3>
+    <p>If you enable cloud semantic parsing, AcornNote sends the transcribed text, not the audio or receipt photo, to the model service you configure. The provider handles the request under its own terms and privacy policy. Your API key is stored in your device’s Keychain and is sent to that provider for authentication. You can disable cloud parsing or remove the key in Settings.</p>
+    <p>Currency conversion requests may ask Frankfurter for an exchange rate using currency codes and a date. These requests do not include the transaction amount or receipt contents.</p>
+    <h3>Backup, sharing, and deletion</h3>
+    <p>If you enable iCloud backup, the app writes a copy of your records and images to the folder you choose in iCloud Drive. API keys are not included. You control exported or shared copies and can remove local records in the app and backup files in the Files app.</p>
+    <h3>Purchases and support</h3>
+    <p>Apple processes payments; AcornNote uses StoreKit transaction information to unlock Pro. If you email us, we use the email and details you send to respond to your request. We do not sell expense data or use it for targeted advertising.</p>
+    <p>Privacy questions: <a href="mailto:eastqqq@gmail.com">eastqqq@gmail.com</a>.</p>
+  </section>
+  <section id="privacy-zh" lang="zh-Hans">
+    <h2>隐私政策</h2>
+    <h3>票据与语音录入</h3>
+    <p>票据、图片和消费记录默认保存在本机。票据文字识别和语音转写在本机完成。相机、照片和麦克风权限用于你选择使用的对应功能。</p>
+    <h3>可选联网功能</h3>
+    <p>开启云端语义解析后，App 会将转写文本发送至你配置的模型服务商，不发送音频或票据照片。服务商按其条款和隐私政策处理请求。API Key 存放在本机钥匙串中，向该服务商发起请求时用于鉴权。你可随时关闭云端解析或移除 Key。</p>
+    <p>换算币种时，App 可能向 Frankfurter 查询币种和日期对应的汇率；查询不包含消费金额或票据内容。</p>
+    <h3>备份、分享与删除</h3>
+    <p>启用 iCloud 备份后，App 将记录和图片备份到你在 iCloud 云盘选定的文件夹，不包含 API Key。你可以在 App 中删除本机记录，在「文件」中删除备份，并自行管理导出或分享的副本。</p>
+    <h3>购买与支持</h3>
+    <p>付款由 Apple 处理，App 使用 StoreKit 交易信息确认 Pro 权益。若你发邮件联系我们，我们会使用你提供的邮箱和信息回复你的请求。我们不出售消费数据，也不将其用于定向广告。</p>
+    <p>隐私问题请发邮件至 <a href="mailto:eastqqq@gmail.com">eastqqq@gmail.com</a>。</p>
+  </section>
+</main>
+</body>
+</html>
